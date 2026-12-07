@@ -1,157 +1,151 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c1c1e,50:2c2c2e,100:F05138&height=120&section=header&animation=twinkling"/>
-
 <div align="center">
 
-<br/>
+<a href="https://sachitmittal.sachitdev.workers.dev/">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=3200&pause=900&color=F05138&center=true&vCenter=true&width=620&height=60&lines=Hi%2C+I'm+Sachit+Mittal;iOS+Developer+%C2%B7+Swift+%26+SwiftUI;I+care+how+apps+look+and+feel" alt="Hi, I'm Sachit Mittal" />
+</a>
 
-```
-  ____             _     _ _     __  __ _ _   _        _
- / ___|  __ _  ___| |__ (_) |_  |  \/  (_) |_| |_ __ _| |
- \___ \ / _` |/ __| '_ \| | __| | |\/| | | __| __/ _` | |
-  ___) | (_| | (__| | | | | |_  | |  | | | |_| || (_| | |
- |____/ \__,_|\___|_| |_|_|\__| |_|  |_|_|\__|\__\__,_|_|
-```
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=800&color=F05138&center=true&vCenter=true&width=500&height=45&lines=iOS+Developer+%7C+Swift+%26+SwiftUI;Building+beautiful+apps+%F0%9F%93%B1;MVVM+%7C+Combine+%7C+Realm;Jodhpur%2C+India+%F0%9F%87%AE%F0%9F%87%B3" />
+**iOS developer from Jodhpur, India. I build smooth, polished iPhone apps with Swift and SwiftUI.**
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sachit-mittal)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MsachitXD)
-[![Mail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachitmittal073@gmail.com)
-
-<br/>
-
-![](https://komarev.com/ghpvc/?username=msachitxd&color=F05138&style=flat-square&label=👀+views)
+<a href="https://sachitmittal.sachitdev.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-F05138?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/sachit-mittal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sachitmittal073@gmail.com"><img src="https://img.shields.io/badge/Email-1C1C1E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://sachitmittal.sachitdev.workers.dev/Sachit_Mittal_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2C2C2E?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
 
 </div>
 
 <br/>
 
----
+## About
 
 <table>
 <tr>
-<td valign="top" width="50%">
-
-### 🍎 Who am I?
+<td width="55%" valign="top">
 
 ```swift
-struct Sachit {
-  var role     = "iOS Developer"
-  var location = "Jodhpur 🇮🇳"
-  var stack    = [
-    "Swift", "SwiftUI",
-    "Combine", "MVVM", "Realm"
-  ]
-  var learning = ["Python", "AI/ML"]
-  var goal     = "ship great apps"
+struct Sachit: Developer {
+    let role      = "iOS Developer"
+    let location  = "Jodhpur, India"
+    let stack     = ["Swift", "SwiftUI", "Combine", "MVVM", "Realm"]
+    let learning  = ["Python", "AI / ML"]
+    let lookingFor = "First full-time iOS role"
 }
 ```
 
 </td>
-<td valign="top" width="50%">
+<td width="45%" valign="top">
 
-### ⚡ Right now
+**Right now**
 
-- 🔨 Building iOS apps with SwiftUI
-- 📐 Practicing clean MVVM architecture
-- 🌊 Using Combine for reactive data flow
-- 🌱 Learning Python on the side
-- 🎯 Looking for my first full-time iOS role
+- Building iOS apps end to end in SwiftUI
+- Writing clean MVVM with Combine for data flow
+- Shipping side projects on GitHub
+- Learning Python and AI on the side
+- Open to iOS roles in India and abroad
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-### 🚀 Projects
+## Featured apps
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🖼️ [WallSky](https://github.com/MsachitXD/WallSky-App)**
-Wallpaper browser for iOS
+### [Top Story](https://github.com/MsachitXD/News-App-With-API)
+Live news from a public REST API, handled reactively with Combine. Tabs for World, Sports and Technology.
 
-`SwiftUI` `MVVM` `Realm`
-
-✔ Category browsing
-✔ Favorites
-✔ High-res downloads
+<img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/Combine-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/MVVM-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/REST_API-2C2C2E?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
 
-**📰 [News Reader](https://github.com/MsachitXD/News-App)**
-Live news with reactive Swift
+### [Hangman](https://github.com/MsachitXD/HangmanGameApp)
+A fully offline word game with 20 categories and 600 words, plus settings that remember you.
 
-`SwiftUI` `Combine` `REST API` `MVVM`
-
-✔ Live API data
-✔ Tabbed categories
-✔ Strict MVVM
+<img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/Core_Data-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/AppStorage-2C2C2E?style=flat-square"/>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**🎲 [ROLL XD](https://github.com/MsachitXD/Dice-App)**
-Polished dice experience
+### [WallSky](https://github.com/MsachitXD/WallSky-App)
+Browse wallpapers by category, save favourites and download in high resolution.
 
-`SwiftUI` `Haptics`
-
-✔ Smooth animations
-✔ Haptic feedback
+<img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/MVVM-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/Realm-2C2C2E?style=flat-square&logo=realm&logoColor=white"/>
 
 </td>
 <td width="50%" valign="top">
 
-**🔤 Hangman**
-Offline word game
+### [ROLL XD](https://github.com/MsachitXD/Dice-App)
+A dice roller with adaptive pip layouts, smooth animation and a haptic on every roll.
 
-`SwiftUI` `Offline`
-
-✔ 20 categories
-✔ 600 words
+<img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/GeometryReader-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/Haptics-2C2C2E?style=flat-square"/>
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-### 📊 Stats
+## Toolkit
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=MsachitXD&theme=dark&hide_border=true&ring=F05138&fire=F05138&currStreakLabel=F05138"/>
+<img src="https://skillicons.dev/icons?i=swift,apple,git,github,figma,py&perline=6" alt="Swift, Apple, Git, GitHub, Figma, Python"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MsachitXD&theme=react-dark&hide_border=true&color=F05138&line=F05138&point=ffffff&area=true&area_color=F05138"/>
+<img src="https://img.shields.io/badge/SwiftUI-1C1C1E?style=flat-square&logo=swift&logoColor=F05138"/>
+<img src="https://img.shields.io/badge/Combine-1C1C1E?style=flat-square"/>
+<img src="https://img.shields.io/badge/MVVM-1C1C1E?style=flat-square"/>
+<img src="https://img.shields.io/badge/MVC-1C1C1E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Realm-1C1C1E?style=flat-square&logo=realm&logoColor=white"/>
+<img src="https://img.shields.io/badge/Core_Data-1C1C1E?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST_APIs-1C1C1E?style=flat-square"/>
+<img src="https://img.shields.io/badge/TestFlight-1C1C1E?style=flat-square&logo=apple&logoColor=white"/>
+<img src="https://img.shields.io/badge/Xcode-1C1C1E?style=flat-square&logo=xcode&logoColor=147EFB"/>
 
 </div>
 
----
+<br/>
 
-### 🏅 Certifications
+## Activity
 
 <div align="center">
 
-![Apple Ads](https://img.shields.io/badge/Apple%20Ads%20Certified%20%E2%80%94%202026-000000?style=flat-square&logo=apple&logoColor=white)
-![Aspire](https://img.shields.io/badge/Aspire%20Leaders%20Program%20%E2%80%94%20Apr%202026-0a66c2?style=flat-square)
-![McKinsey](https://img.shields.io/badge/McKinsey%20Forward%20Program%20%E2%80%94%20Dec%202025-003366?style=flat-square)
-![Udemy](https://img.shields.io/badge/iOS%20Dev%20Masterclass%202026%20%E2%80%94%20Udemy-A435F0?style=flat-square&logo=udemy&logoColor=white)
+<img src="https://streak-stats.demolab.com?user=MsachitXD&theme=dark&hide_border=true&background=1C1C1E&ring=F05138&fire=F05138&currStreakLabel=F05138&sideLabels=FFFFFF&dates=8E8E93" alt="GitHub streak" width="560"/>
+
+<br/><br/>
+
+<a href="https://github.com/MsachitXD">
+  <img src="https://ghchart.rshah.org/F05138/MsachitXD" alt="Sachit's GitHub contribution chart" width="100%"/>
+</a>
 
 </div>
 
----
+<br/>
+
+## Certifications
+
+| | Certification | Issuer | Year |
+|:-:|:--|:--|:-:|
+| <img src="https://cdn.simpleicons.org/apple/8E8E93" width="16"/> | Apple Ads Certified Professional | Apple | 2026 |
+| 🎓 | Aspire Leaders Program | Aspire Institute | 2026 |
+| 🎓 | Forward Program | McKinsey.org | 2025 |
+| <img src="https://cdn.simpleicons.org/udemy/A435F0" width="16"/> | iOS Development Masterclass: SwiftUI, SwiftData & AI | Udemy | 2025 |
+
+<br/>
 
 <div align="center">
-  <sub>Swift · SwiftUI · Combine · MVVM · Realm &nbsp;|&nbsp; Building one app at a time 📱</sub>
-</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c2c2e,100:1c1c1e&height=80&section=footer"/>
+**Let's build something.** Open to iOS roles, internships and trainee programs.
+
+<a href="https://sachitmittal.sachitdev.workers.dev/"><b>sachitmittal.sachitdev.workers.dev</b></a>
+
+</div>
