@@ -57,17 +57,17 @@ struct Sachit: Developer {
 <td width="50%" valign="top">
 
 ### [Top Story](https://github.com/MsachitXD/News-App-With-API)
-Live news from a public REST API, handled reactively with Combine. Tabs for World, Sports and Technology.
+Live India & World news from a public REST API using async/await and @Observable, with 6 categories, search and bookmarks.
 
-<img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/Combine-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/MVVM-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/REST_API-2C2C2E?style=flat-square"/>
+<img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/async%2Fawait-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/MVVM-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/REST_API-2C2C2E?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
 
 ### [Hangman](https://github.com/MsachitXD/HangmanGameApp)
-A fully offline word game with 20 categories and 600 words, plus settings that remember you.
+A fully offline word game with 600 words across 10 categories and 5 levels, plus settings that remember you.
 
-<img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/Core_Data-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/AppStorage-2C2C2E?style=flat-square"/>
+<img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/SwiftData-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/AppStorage-2C2C2E?style=flat-square"/>
 
 </td>
 </tr>
@@ -82,7 +82,7 @@ Browse wallpapers by category, save favourites and download in high resolution.
 </td>
 <td width="50%" valign="top">
 
-### [ROLL XD](https://github.com/MsachitXD/Dice-App)
+### [Dicey](https://github.com/MsachitXD/Dice-App)
 A dice roller with adaptive pip layouts, smooth animation and a haptic on every roll.
 
 <img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/GeometryReader-2C2C2E?style=flat-square"/> <img src="https://img.shields.io/badge/Haptics-2C2C2E?style=flat-square"/>
@@ -106,7 +106,8 @@ A dice roller with adaptive pip layouts, smooth animation and a haptic on every 
 <img src="https://img.shields.io/badge/MVVM-1C1C1E?style=flat-square"/>
 <img src="https://img.shields.io/badge/MVC-1C1C1E?style=flat-square"/>
 <img src="https://img.shields.io/badge/Realm-1C1C1E?style=flat-square&logo=realm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Core_Data-1C1C1E?style=flat-square"/>
+<img src="https://img.shields.io/badge/SwiftData-1C1C1E?style=flat-square"/>
+<img src="https://img.shields.io/badge/async%2Fawait-1C1C1E?style=flat-square"/>
 <img src="https://img.shields.io/badge/REST_APIs-1C1C1E?style=flat-square"/>
 <img src="https://img.shields.io/badge/TestFlight-1C1C1E?style=flat-square&logo=apple&logoColor=white"/>
 <img src="https://img.shields.io/badge/Xcode-1C1C1E?style=flat-square&logo=xcode&logoColor=147EFB"/>
